@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <title>TechStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TechStore</h1>
+
+        <nav>
+            <a href="#">Bosh sahifa</a>
+            <a href="#mahsulot">Mahsulotlar</a>
+            <a href="#aloqa">Aloqa</a>
+        </nav>
+
+        <p>🛒 Savatcha: <span id="count">0</span></p>
+    </header>
+
+    <div class="banner">
+        <center>
+        <h2>Kompyuter aksessuarlari do'koni</h2>
+        <b>Eng sifatli mahsulotlar bizda!</b>
+        </center>
+    </div>
+
+    <h2 id="mahsulot" class="title">Bizning mahsulotlar</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=300">
+            <h3>Klaviatura</h3>
+            <p>250 000 so'm</p>
+            <button onclick="add()">Sotib olish</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=300">
+            <h3>Sichqoncha</h3>
+            <p>120 000 so'm</p>
+            <button onclick="add()">Sotib olish</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300">
+            <h3>Quloqchin</h3>
+            <p>180 000 so'm</p>
+            <button onclick="add()">Sotib olish</button>
+        </div>
+
+    </div>
+
+    <footer id="aloqa">
+        <h3>TechStore</h3>
+        <p>Biz bilan bog'laning: info@techstore.uz</p>
+        <p>+998931492212</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
